@@ -16,5 +16,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Scouting App"
+rootProject.name = "PhoenixScout"
 include ':app'

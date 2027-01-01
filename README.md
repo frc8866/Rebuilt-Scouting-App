@@ -1,3 +1,6 @@
+# PhoenixScout
+
+FRC 8866's match scouting app for Android tablets.
 
 How to run scouting at comps:
 1. Put tablets on charge immediately after arriving at comp.
